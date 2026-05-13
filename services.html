@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - BlueWave Solutions</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h2><i class="fas fa-wave-square"></i> BlueWave</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link active">Services</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Services Section -->
+    <section class="services-hero">
+        <div class="container">
+            <h1>Our Services</h1>
+            <p>Comprehensive digital solutions tailored to your business needs</p>
+        </div>
+    </section>
+
+    <section class="services-section">
+        <div class="container">
+            <div class="services-grid">
+                <div class="service-card" data-modal="web-dev">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Custom responsive websites built with modern technologies. From simple landing pages to complex web applications.</p>
+                    <div class="service-features">
+                        <span>React & Vue.js</span>
+                        <span>Node.js Backend</span>
+                        <span>SEO Optimized</span>
+                    </div>
+                </div>
+
+                <div class="service-card" data-modal="mobile-app">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile Apps</h3>
+                    <p>Native and cross-platform mobile applications for iOS and Android. Beautiful, fast, and user-friendly.</p>
+                    <div class="service-features">
+                        <span>React Native</span>
+                        <span>Flutter</span>
+                        <span>App Store Ready</span>
+                    </div>
+                </div>
+
+                <div class="service-card" data-modal="ui-ux">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>Intuitive and beautiful user experiences that convert visitors into customers. Design that works.</p>
+                    <div class="service-features">
+                        <span>Figma & Adobe XD</span>
+                        <span>User Research</span>
+                        <span>Prototyping</span>
+                    </div>
+                </div>
+
+                <div class="service-card" data-modal="digital-marketing">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Digital Marketing</h3>
+                    <p>Comprehensive digital marketing strategies including SEO, PPC, social media, and content marketing.</p>
+                    <div class="service-features">
+                        <span>SEO & SEM</span>
+                        <span>Social Media</span>
+                        <span>Analytics</span>
+                    </div>
+                </div>
+
+                <div class="service-card" data-modal="cloud">
+                    <div class="service-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3>Cloud Solutions</h3>
+                    <p>Scalable cloud infrastructure and DevOps services. AWS, Azure, and Google Cloud certified experts.</p>
+                    <div class="service-features">
+                        <span>AWS Certified</span>
+                        <span>CI/CD Pipelines</span>
+                        <span>99.9% Uptime</span>
+                    </div>
+                </div>
+
+                <div class="service-card" data-modal="ai-ml">
+                    <div class="service-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI & Machine Learning</h3>
+                    <p>Cutting-edge AI solutions including chatbots, predictive analytics, and computer vision.</p>
+                    <div class="service-features">
+                        <span>TensorFlow</span>
+                        <span>Python ML</span>
+                        <span>Custom Models</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal -->
+    <div id="serviceModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-wave-square"></i> BlueWave</h3>
+                    <p>Transforming businesses with innovative digital solutions.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Innovation St, Tech City</p>
+                    <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> hello@bluewave.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 BlueWave Solutions. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
